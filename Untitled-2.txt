@@ -1,0 +1,103 @@
+queue : line me lgana 
+
+job line me lgati hai
+
+1 saath 1100 user ko mail 
+
+sari emails ko job ke ander dispatch kr dete hai
+
+date : 26 JUNE 2026 time => 5:51 PM
+Absolutely. Since this project is quite large (20+ files including migrations, models, guards, middleware, Livewire classes, Blade views, routes, cache, polymorphic relationships, authentication, comments, and search), it's not practical or reliable to provide the entire project in one chat response. It would exceed the response length limit, and code would get truncated.
+
+The best approach is to build it module by module, where each module is complete, runnable, and includes:
+
+✅ Complete file path
+✅ Full code (no omissions)
+✅ Layman's explanation in comments
+✅ Commands to run
+✅ URLs to test
+✅ Expected database output
+✅ Testing steps before moving on
+Proposed Modules
+
+Module 1 – Project Setup & Authentication
+
+Folder structure
+Admin model
+Guards
+Migrations
+Seeders
+Login
+Routes
+Dashboard
+Test URLs
+
+Module 2 – Blog CRUD
+
+Blog migration
+Morph relationship
+Admin blog create
+User blog create
+Edit/Delete
+Global blog listing
+
+Module 3 – Comments
+
+Polymorphic comments
+Admin/User comments
+Display comments
+
+Module 4 – Search + File Cache
+
+Search
+Cache::remember()
+Cache invalidation
+Performance explanation
+
+Module 5 – Finishing
+
+Middleware
+Authorization
+UI improvements
+Interview questions
+Final project structure
+I recommend we start with Module 1.
+
+It will include approximately 15 complete files with full code:
+
+app/
+ ├── Models/
+ │      Admin.php
+ │
+ ├── Livewire/
+ │      Auth/Login.php
+ │      Admin/Dashboard.php
+ │      User/Dashboard.php
+ │
+ ├── Http/Middleware/
+ │      AdminMiddleware.php
+
+config/
+ └── auth.php
+
+database/
+ ├── migrations/
+ ├── seeders/
+
+resources/
+ └── views/
+       layouts/app.blade.php
+       livewire/auth/login.blade.php
+       livewire/admin/dashboard.blade.php
+       livewire/user/dashboard.blade.php
+
+routes/
+ └── web.php
+
+Every file will have the exact full path and complete code, and once Module 1 is working in your project, we'll move to Module 2 (Blogs) without changing the previous code.
+
+give proepr code with proper file path for all modules and how to test full file code with proper commnets in 1 go and explain me flow in laymann manner for better understanding
+
+give proper file code with code wriitern inside file with path for all modeules 
+
+for now provide modeule 1 all file codes with their paths mentioned 
